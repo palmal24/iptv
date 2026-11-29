@@ -9,8 +9,6 @@ https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT3/default/index.mpd
 https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT4/default/index.mpd
 #EXTINF:0 tvg-country="HR" tvg-logo="" group-title="Channels",RTL (1080p)
 https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/RTL/default/index.mpd
-#EXTINF:0 tvg-country="HR" tvg-logo="" group-title="Channels",RTL 2 (1080p)
-https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/RTL2/default/index.mpd
 #EXTINF:0 tvg-country="HR" tvg-logo="" group-title="Channels",TV Jadran (720p) [Not 24/7]
 https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8
 #EXTINF:0 tvg-country="HR" tvg-logo="" group-title="Channels",DAZN
@@ -19,19 +17,17 @@ https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 https://diadoratv.stream/live/diadora/playlist.m3u8
 #EXTINF:0 tvg-country="HR" tvg-logo="" group-title="Channels",TV Nova (720p)
 https://stream.agatin.hr:3727/live/tvnovalive.m3u8
-#EXTINF:0 tvg-country="HR" tvg-logo="" group-title="Channels",TV Nova2
-https://stream.luci.xyz/hls/LTV.m3u8
-#EXTINF:0 tvg-country="ES" tvg-logo="" group-title="Channels",PTV Granada (720p)
-https://streamer.zapitv.com/PTV-granada/index.m3u8
-#EXTINF:0 tvg-country="ES" tvg-logo="" group-title="Channels",Popular TV Murcia (1080p) [Not 24/7]
-https://cloud.fastchannel.es/mic/manifiest/populartvrm.m3u8
+#EXTINF:0 tvg-logo="", group-title="Channels", CMC HR
+https://stream.cmctv.hr:49998/cmc/live.m3u8
 #EXTINF:0 tvg-country="HR" tvg-logo="" group-title="Channels",N1 HR
 https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1hrv&u=n1info&p=n1Sh4redSecre7iNf0&player=m3u8
 #EXTINF:0 tvg-country="BH" tvg-logo="" group-title="Channels",N1 BH
 https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1bos&u=n1info&p=n1Sh4redSecre7iNf0&player=m3u8
 #EXTINF:0 tvg-country="RS" tvg-logo="" group-title="Channels",N1 RS
 https://best-str.umn.cdn.united.cloud/stream?channel=n1srp&p=n1Sh4redSecre7iNf0&sp=n1info&stream=sp1400&u=n1info
+#EXTINF:0 tvg-country="RS" tvg-logo="" group-title="Channels",Nova RS
+https://best-str.umn.cdn.united.cloud/stream?channel=novashd&p=n0v43!23t001&player=m3u8&sp=novas&stream=hp7000&u=novas
 #EXTINF:0 tvg-logo="https://i.imgur.com/HBPnUD5.png", group-title="Channels", Kurir (net)
 https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8
-#EXTINF:0 tvg-logo="", group-title="Channels", CMC HR
-https://stream.cmctv.hr:49998/cmc/live.m3u8
+#EXTINF:0 tvg-country="RS", group-title="Channels", Blic TV
+https://edge-rs-06.maksnet.tv/blictv-secure/smil:blictv-secure.smil/playlist.m3u8
